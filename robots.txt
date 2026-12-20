@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vinay-singh-sns.github.io/sitemap.xml

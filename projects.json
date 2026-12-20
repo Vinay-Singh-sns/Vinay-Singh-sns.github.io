@@ -1,0 +1,116 @@
+[
+  {
+    "id": "vtol",
+    "title": "Fixed-wing. Vertical ambition.",
+    "name": "4+1 Fixed-Wing VTOL",
+    "category": "UAV systems",
+    "filter": "uav",
+    "image": "vtol",
+    "label": "SUMMER RESEARCH • 2026",
+    "summary": "A QuadPlane combining four vertical-lift motors with a forward pusher. From hardware integration to flight-controller configuration and transition tuning.",
+    "tags": [
+      "ArduPilot",
+      "Cube Orange+",
+      "Mission Planner"
+    ],
+    "problem": "Combine vertical take-off and landing with fixed-wing cruise in a single 4+1 aircraft.",
+    "contribution": "Integrated flight-control hardware, configured motor and servo outputs, worked through PWM conflicts and ESC BEC faults, and tuned transition behaviour and quad-assist failsafes.",
+    "result": "Documented the system architecture, telemetry, flight modes, configuration and flight testing in an eight-chapter engineering report.",
+    "link": "https://github.com/Vinay-Singh-sns/4-1-Config-Fixed-Wing-VTOL",
+    "linkLabel": "Read engineering report"
+  },
+  {
+    "id": "airmouse",
+    "title": "Autonomy without GPS.",
+    "name": "Project AirMouse",
+    "category": "Autonomous robotics",
+    "filter": "robotics",
+    "image": "airmouse",
+    "label": "NIDAR 2027 • IN DEVELOPMENT",
+    "summary": "An indoor UAV for search, mapping and survivor localisation. Building perception and navigation where satellite positioning cannot help.",
+    "tags": [
+      "ROS 2",
+      "LiDAR",
+      "Jetson Orin Nano"
+    ],
+    "problem": "Develop a GPS-denied UAV for indoor search in a 15 × 15 m maze, targeting a 30-minute mission window.",
+    "contribution": "Integrated onboard computing and sensors, corrected motor mapping and hover vibration, and deployed Google Cartographer with LiDAR and IMU data through MAVROS.",
+    "result": "Produced 2D occupancy grids at 0.05 m resolution. Autonomous navigation and real-time video streaming remain in development."
+  },
+  {
+    "id": "ascend",
+    "title": "Perceive. Navigate. Dock.",
+    "name": "Project Ascend",
+    "category": "Autonomous robotics",
+    "filter": "robotics",
+    "image": null,
+    "label": "ISRO ROBOTICS CHALLENGE • 2026",
+    "summary": "A UAV platform integrating visual perception, sensor fusion and autonomous docking. IRoC 2026 semi-finalist project.",
+    "tags": [
+      "PX4",
+      "ORB-SLAM3",
+      "Raspberry Pi 5"
+    ],
+    "problem": "Enable autonomous flight and docking with a compact UAV using onboard visual and inertial perception.",
+    "contribution": "Integrated Raspberry Pi 5, RealSense D435i and Pixhawk 6C; worked on stereo-depth, IMU and optical-flow fusion, and a conductive-contact docking interface with resumable data transfer.",
+    "result": "Achieved velocity-stabilised hover and autonomous docking, as documented in my CV. Reached the semi-finals of IRoC 2026."
+  },
+  {
+    "id": "waypoint",
+    "title": "Turning paths into flight.",
+    "name": "3D Spiral Navigation",
+    "category": "UAV systems",
+    "filter": "uav",
+    "image": "waypoint",
+    "label": "AUTONOMOUS MISSION PLANNING",
+    "summary": "Conical-spiral trajectories for an S500 quadcopter, with waypoint planning, geo-fencing and return-to-launch behaviour.",
+    "tags": [
+      "ArduCopter",
+      "MAVLink",
+      "Mission Planner"
+    ],
+    "problem": "Make an autonomous quadcopter follow a smooth, expanding three-dimensional spiral within a geo-fenced mission.",
+    "contribution": "Built and configured an S500 platform with Pixhawk and M8N GPS. Planned the spiral geometry, increased waypoint density from 51 to 250, and configured take-off and automated RTL.",
+    "result": "Smoothed the helical trajectory and integrated geo-fence failsafes into the mission workflow."
+  },
+  {
+    "id": "player",
+    "title": "Playback, built for Linux.",
+    "name": "SNS Player",
+    "category": "Software",
+    "filter": "software",
+    "image": null,
+    "label": "NATIVE DESKTOP APPLICATION",
+    "summary": "A native C++ video player for Ubuntu with Qt controls, libmpv playback, playlists, subtitles and offline use.",
+    "tags": [
+      "C++",
+      "Qt",
+      "libmpv"
+    ],
+    "problem": "Create an offline desktop video player with a practical interface for everyday use on Ubuntu.",
+    "contribution": "The public project includes native playback, configurable video sizing, playlists, subtitle handling, keyboard shortcuts and packaged releases for AMD64 and ARM64.",
+    "result": "Source code, installation instructions and release packages are available on GitHub.",
+    "link": "https://github.com/Vinay-Singh-sns/SNS-player",
+    "linkLabel": "Explore source code"
+  },
+  {
+    "id": "camera",
+    "title": "A clearer capture workflow.",
+    "name": "SNS Camera",
+    "category": "Software",
+    "filter": "software",
+    "image": null,
+    "label": "NATIVE DESKTOP APPLICATION",
+    "summary": "An Ubuntu camera application with live preview, photo capture, recording controls and local storage.",
+    "tags": [
+      "C++17",
+      "Qt 6",
+      "GStreamer"
+    ],
+    "problem": "Bring camera preview, photo capture and recording into a native Linux application.",
+    "contribution": "The public project combines Qt 6 controls with a GStreamer capture and encoding pipeline, configurable device settings, timers and recording formats.",
+    "result": "Source code, build instructions and packages for AMD64 and ARM64 are available on GitHub.",
+    "link": "https://github.com/Vinay-Singh-sns/Camera",
+    "linkLabel": "Explore source code"
+  }
+]
