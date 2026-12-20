@@ -6,8 +6,9 @@ A responsive personal portfolio for internship, research and placement applicati
 
 ## Edit content
 
-- `index.html`: introduction, project summaries, experience, skills, education, achievements and contact details.
-- `projects.json`: project detail dialogs. Keep matching project summaries in `index.html` in sync.
+- `index.html`: introduction and navigation to the dedicated pages.
+- `projects.html`, `experience.html`, `skills.html`, `education.html`, `contact.html`: the main portfolio sections, each with its own URL.
+- `projects.json`: project detail dialogs. Keep matching project summaries in `projects.html` in sync.
 - `styles.css`: palette, layout, typography and responsive rules.
 - `assets/Vinay-Singh-Resume.pdf`: replace this file to update the downloadable CV.
 - `assets/`: optimised photographs, local font and original contour artwork.
@@ -34,7 +35,7 @@ Bebas Neue is distributed under the SIL Open Font License; see `assets/FONT-LICE
 
 ## Included interactions
 
-Project category filters; accessible modal project notes with Escape-to-close and focus restoration; mobile navigation; scroll-aware section navigation; email copying with an error fallback; reduced-motion support; PDF download and direct viewing.
+Project category filters; accessible modal project notes with Escape-to-close and focus restoration; mobile navigation; active-page navigation; email copying with an error fallback; reduced-motion support; PDF download and direct viewing.
 
 ## Snake Robot source
 

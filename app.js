@@ -18,22 +18,16 @@ document.addEventListener('keydown', event => {
     navigation.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); menu.textContent = 'Menu'; menu.focus();
   }
 });
-const sections = navLinks.map(link => document.querySelector(link.getAttribute('href')));
-let scrollScheduled = false;
-function updateSection() {
-  const cutoff = window.innerWidth <= 680 ? 150 : 180;
-  let current = sections[0];
-  for (const section of sections) if (section.getBoundingClientRect().top <= cutoff) current = section;
-  navLinks.forEach(link => {
-    const active = link.hash === '#' + current.id;
-    link.classList.toggle('active', active);
-    if (active) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');
-    if (active) document.getElementById('current-section').textContent = link.textContent.trim();
-  });
-  scrollScheduled = false;
+const legacyPages = {
+  '#projects': 'projects.html',
+  '#experience': 'experience.html',
+  '#skills': 'skills.html',
+  '#education': 'education.html',
+  '#contact': 'contact.html'
+};
+if (document.body.dataset.page === 'overview' && legacyPages[location.hash]) {
+  location.replace(legacyPages[location.hash]);
 }
-window.addEventListener('scroll', () => { if (!scrollScheduled) { scrollScheduled = true; requestAnimationFrame(updateSection); } }, { passive: true });
-updateSection();
 const projectCards = [...document.querySelectorAll('[data-category]')];
 document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
   const category = button.dataset.filter;
@@ -47,6 +41,7 @@ document.querySelectorAll('.filter').forEach(button => button.addEventListener('
   document.getElementById('filter-status').textContent = `${count} projects shown`;
 }));
 const dialog = document.getElementById('project-dialog');
+if (dialog) {
 const dialogContent = document.getElementById('dialog-content');
 let lastProjectButton;
 let projectData;
@@ -83,7 +78,9 @@ document.querySelectorAll('.project-open').forEach(button => button.addEventList
 document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => { if (event.target === dialog) { const box = dialog.getBoundingClientRect(); if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close(); } });
 dialog.addEventListener('close', () => { document.body.classList.remove('modal-open'); if (lastProjectButton) lastProjectButton.focus(); });
-document.getElementById('copy-email').addEventListener('click', async () => {
+}
+const copyEmail = document.getElementById('copy-email');
+if (copyEmail) copyEmail.addEventListener('click', async () => {
   const status = document.getElementById('copy-status');
   try { await navigator.clipboard.writeText('vinay.ug24che0133@bitsindri.ac.in'); status.textContent = 'Email address copied.'; }
   catch { status.textContent = 'Please select the email address above to copy it.'; }

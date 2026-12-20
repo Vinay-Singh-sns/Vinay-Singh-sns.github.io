@@ -1,1 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://vinay-singh-sns.github.io/</loc></url><url><loc>https://vinay-singh-sns.github.io/snake-robot.html</loc></url><url><loc>https://vinay-singh-sns.github.io/vtol.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://vinay-singh-sns.github.io/</loc></url>
+  <url><loc>https://vinay-singh-sns.github.io/projects.html</loc></url>
+  <url><loc>https://vinay-singh-sns.github.io/experience.html</loc></url>
+  <url><loc>https://vinay-singh-sns.github.io/skills.html</loc></url>
+  <url><loc>https://vinay-singh-sns.github.io/education.html</loc></url>
+  <url><loc>https://vinay-singh-sns.github.io/contact.html</loc></url>
+  <url><loc>https://vinay-singh-sns.github.io/snake-robot.html</loc></url>
+  <url><loc>https://vinay-singh-sns.github.io/vtol.html</loc></url>
+</urlset>
