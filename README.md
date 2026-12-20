@@ -11,6 +11,7 @@ A responsive personal portfolio for internship, research and placement applicati
 - `styles.css`: palette, layout, typography and responsive rules.
 - `assets/Vinay-Singh-Resume.pdf`: replace this file to update the downloadable CV.
 - `assets/`: optimised photographs, local font and original contour artwork.
+- `vtol.html` and `vtol/`: dedicated 4+1 VTOL page with build media, architecture, configuration, test notes and the 80-page report.
 - `snake-robot.html` and `snake-robot/`: dedicated project page with web video, interactive STL viewer, five readable/downloadable Arduino sketches, report PDF and file bundle.
 
 ## Preview
