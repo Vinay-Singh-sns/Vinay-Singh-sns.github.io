@@ -11,6 +11,7 @@ A responsive personal portfolio for internship, research and placement applicati
 - `styles.css`: palette, layout, typography and responsive rules.
 - `assets/Vinay-Singh-Resume.pdf`: replace this file to update the downloadable CV.
 - `assets/`: optimised photographs, local font and original contour artwork.
+- `snake-robot.html` and `snake-robot/`: dedicated project page with web video, interactive STL viewer, five readable/downloadable Arduino sketches, report PDF and file bundle.
 
 ## Preview
 
@@ -33,3 +34,7 @@ Bebas Neue is distributed under the SIL Open Font License; see `assets/FONT-LICE
 ## Included interactions
 
 Project category filters; accessible modal project notes with Escape-to-close and focus restoration; mobile navigation; scroll-aware section navigation; email copying with an error fallback; reduced-motion support; PDF download and direct viewing.
+
+## Snake Robot source
+
+The project page uses local prototype photographs/videos. The four STL meshes and five sketches are from NOOBOTICS/SnakeRobot commit `e7222d19deb866bc34c03da08f4fbfa71ff0dc19`; attribution appears on the page. The local English technical report separates facts in the files from build recommendations. STL units and hardware specifications are unverified.
