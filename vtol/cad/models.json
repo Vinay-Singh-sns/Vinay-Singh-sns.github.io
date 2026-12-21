@@ -1,0 +1,324 @@
+[
+  {
+    "name": "14mm rod.STL",
+    "file": "vtol/cad/models/01-14mm-rod.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "16.25.STL",
+    "file": "vtol/cad/models/02-16-25.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "1st tail_elevator.STL",
+    "file": "vtol/cad/models/03-1st-tail-elevator.stl",
+    "category": "Fuselage & tail",
+    "triangles": 310,
+    "bytes": 15584
+  },
+  {
+    "name": "1st_control surface.STL",
+    "file": "vtol/cad/models/04-1st-control-surface.stl",
+    "category": "Wings & controls",
+    "triangles": 440,
+    "bytes": 22084
+  },
+  {
+    "name": "2nd tail..STL",
+    "file": "vtol/cad/models/05-2nd-tail.stl",
+    "category": "Fuselage & tail",
+    "triangles": 2122,
+    "bytes": 106184
+  },
+  {
+    "name": "2nd tail_elevator.STL",
+    "file": "vtol/cad/models/06-2nd-tail-elevator.stl",
+    "category": "Fuselage & tail",
+    "triangles": 310,
+    "bytes": 15584
+  },
+  {
+    "name": "2nd tail_wing(p1) trial 1.STL",
+    "file": "vtol/cad/models/07-2nd-tail-wing-p1-trial-1.stl",
+    "category": "Wings & controls",
+    "triangles": 2074,
+    "bytes": 103784
+  },
+  {
+    "name": "2nd_tail(f).STL",
+    "file": "vtol/cad/models/08-2nd-tail-f.stl",
+    "category": "Fuselage & tail",
+    "triangles": 2318,
+    "bytes": 115984
+  },
+  {
+    "name": "Assem3.STL",
+    "file": "vtol/cad/models/09-assem3.stl",
+    "category": "Assemblies",
+    "triangles": 14510,
+    "bytes": 725584
+  },
+  {
+    "name": "controller_3.STL",
+    "file": "vtol/cad/models/10-controller-3.stl",
+    "category": "Mounts & fittings",
+    "triangles": 444,
+    "bytes": 22284
+  },
+  {
+    "name": "filament holder(f).STL",
+    "file": "vtol/cad/models/11-filament-holder-f.stl",
+    "category": "Mounts & fittings",
+    "triangles": 956,
+    "bytes": 47884
+  },
+  {
+    "name": "filament holder(f_p1).STL",
+    "file": "vtol/cad/models/12-filament-holder-f-p1.stl",
+    "category": "Mounts & fittings",
+    "triangles": 750,
+    "bytes": 37584
+  },
+  {
+    "name": "filament holder(f_p2).STL",
+    "file": "vtol/cad/models/13-filament-holder-f-p2.stl",
+    "category": "Mounts & fittings",
+    "triangles": 680,
+    "bytes": 34084
+  },
+  {
+    "name": "front cover(assembled).STL",
+    "file": "vtol/cad/models/14-front-cover-assembled.stl",
+    "category": "Assemblies",
+    "triangles": 3804,
+    "bytes": 190284
+  },
+  {
+    "name": "front cover(assembled)2.STL",
+    "file": "vtol/cad/models/15-front-cover-assembled-2.stl",
+    "category": "Assemblies",
+    "triangles": 3788,
+    "bytes": 189484
+  },
+  {
+    "name": "fuselage(f) p1.STL",
+    "file": "vtol/cad/models/16-fuselage-f-p1.stl",
+    "category": "Fuselage & tail",
+    "triangles": 20144,
+    "bytes": 1007284
+  },
+  {
+    "name": "inserter.STL",
+    "file": "vtol/cad/models/17-inserter.stl",
+    "category": "Mounts & fittings",
+    "triangles": 1900,
+    "bytes": 95084
+  },
+  {
+    "name": "left aing(f_p2) p1.STL",
+    "file": "vtol/cad/models/18-left-aing-f-p2-p1.stl",
+    "category": "Wings & controls",
+    "triangles": 5450,
+    "bytes": 272584
+  },
+  {
+    "name": "left wing (f_p1) Trial 4.STL",
+    "file": "vtol/cad/models/19-left-wing-f-p1-trial-4.stl",
+    "category": "Wings & controls",
+    "triangles": 5490,
+    "bytes": 274584
+  },
+  {
+    "name": "left wing (f_p1).STL",
+    "file": "vtol/cad/models/20-left-wing-f-p1.stl",
+    "category": "Wings & controls",
+    "triangles": 466,
+    "bytes": 23384
+  },
+  {
+    "name": "left wing aileron.STL",
+    "file": "vtol/cad/models/21-left-wing-aileron.stl",
+    "category": "Wings & controls",
+    "triangles": 558,
+    "bytes": 27984
+  },
+  {
+    "name": "left wing aileron_5.STL",
+    "file": "vtol/cad/models/22-left-wing-aileron-5.stl",
+    "category": "Wings & controls",
+    "triangles": 798,
+    "bytes": 39984
+  },
+  {
+    "name": "left wing(f_p2) p2.STL",
+    "file": "vtol/cad/models/23-left-wing-f-p2-p2.stl",
+    "category": "Wings & controls",
+    "triangles": 670,
+    "bytes": 33584
+  },
+  {
+    "name": "motor holder(f).STL",
+    "file": "vtol/cad/models/24-motor-holder-f.stl",
+    "category": "Mounts & fittings",
+    "triangles": 2108,
+    "bytes": 105484
+  },
+  {
+    "name": "motor mount.STL",
+    "file": "vtol/cad/models/25-motor-mount.stl",
+    "category": "Mounts & fittings",
+    "triangles": 1640,
+    "bytes": 82084
+  },
+  {
+    "name": "motor mount_new.STL",
+    "file": "vtol/cad/models/26-motor-mount-new.stl",
+    "category": "Mounts & fittings",
+    "triangles": 5934,
+    "bytes": 296784
+  },
+  {
+    "name": "motor_holder.STL",
+    "file": "vtol/cad/models/27-motor-holder.stl",
+    "category": "Mounts & fittings",
+    "triangles": 5354,
+    "bytes": 267784
+  },
+  {
+    "name": "right wing (f_p1).STL",
+    "file": "vtol/cad/models/28-right-wing-f-p1.stl",
+    "category": "Wings & controls",
+    "triangles": 5494,
+    "bytes": 274784
+  },
+  {
+    "name": "right wing aileron.STL",
+    "file": "vtol/cad/models/29-right-wing-aileron.stl",
+    "category": "Wings & controls",
+    "triangles": 582,
+    "bytes": 29184
+  },
+  {
+    "name": "right wing(f_p2) p1.STL",
+    "file": "vtol/cad/models/30-right-wing-f-p2-p1.stl",
+    "category": "Wings & controls",
+    "triangles": 5472,
+    "bytes": 273684
+  },
+  {
+    "name": "right wing(f_p2) p2.STL",
+    "file": "vtol/cad/models/31-right-wing-f-p2-p2.stl",
+    "category": "Wings & controls",
+    "triangles": 694,
+    "bytes": 34784
+  },
+  {
+    "name": "right_ wing aileron_5.STL",
+    "file": "vtol/cad/models/32-right-wing-aileron-5.stl",
+    "category": "Wings & controls",
+    "triangles": 796,
+    "bytes": 39884
+  },
+  {
+    "name": "rod 7 mm.STL",
+    "file": "vtol/cad/models/33-rod-7-mm.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "rod holder(f).STL",
+    "file": "vtol/cad/models/34-rod-holder-f.stl",
+    "category": "Rods & spars",
+    "triangles": 8192,
+    "bytes": 409684
+  },
+  {
+    "name": "rod(14_10.5).STL",
+    "file": "vtol/cad/models/35-rod-14-10-5.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "rod(16.25_350).STL",
+    "file": "vtol/cad/models/36-rod-16-25-350.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "rod(6.24_4.5_106).STL",
+    "file": "vtol/cad/models/37-rod-6-24-4-5-106.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "rod(7_4.5).STL",
+    "file": "vtol/cad/models/38-rod-7-4-5.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "rod(9.5_4.5_106).STL",
+    "file": "vtol/cad/models/39-rod-9-5-4-5-106.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "rod_14-8mm.STL",
+    "file": "vtol/cad/models/40-rod-14-8mm.stl",
+    "category": "Rods & spars",
+    "triangles": 288,
+    "bytes": 14484
+  },
+  {
+    "name": "tail part().STL",
+    "file": "vtol/cad/models/41-tail-part.stl",
+    "category": "Fuselage & tail",
+    "triangles": 13562,
+    "bytes": 678184
+  },
+  {
+    "name": "TAIL(assembled.STL",
+    "file": "vtol/cad/models/42-tail-assembled.stl",
+    "category": "Assemblies",
+    "triangles": 13562,
+    "bytes": 678184
+  },
+  {
+    "name": "tail_wing(p1) trial 1.STL",
+    "file": "vtol/cad/models/43-tail-wing-p1-trial-1.stl",
+    "category": "Wings & controls",
+    "triangles": 2120,
+    "bytes": 106084
+  },
+  {
+    "name": "wire holder 1.STL",
+    "file": "vtol/cad/models/44-wire-holder-1.stl",
+    "category": "Mounts & fittings",
+    "triangles": 612,
+    "bytes": 30684
+  },
+  {
+    "name": "wire holder trial 2.STL",
+    "file": "vtol/cad/models/45-wire-holder-trial-2.stl",
+    "category": "Mounts & fittings",
+    "triangles": 1278,
+    "bytes": 63984
+  },
+  {
+    "name": "wire_holder.STL",
+    "file": "vtol/cad/models/46-wire-holder.stl",
+    "category": "Mounts & fittings",
+    "triangles": 648,
+    "bytes": 32484
+  }
+]
